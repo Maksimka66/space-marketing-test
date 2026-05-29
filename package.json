@@ -1,0 +1,16 @@
+{
+  "name": "space-marketing-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node ./127.0.0.1_8081/dl/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "intl-tel-input": "^29.0.3"
+  }
+}
